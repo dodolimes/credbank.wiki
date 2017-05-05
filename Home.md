@@ -7,7 +7,9 @@
 e.g
 
 |         Event name     | at    | aim   | …..    | credibility class |
+
 | attack_paris_police    | 123   | 1452  | …….    | 4                 |
+
 ….
 
 To get the complete unigram and bigram feature file run **bag_of_words_analyser -> bag_of_words_extractor -> bow_create_csv**
