@@ -22,6 +22,7 @@ information of the tagger can be found here: http://www.cs.cmu.edu/~ark/TweetNLP
 wrapper livers here: https://github.com/ianozsvald/ark-tweet-nlp-python.
 
 **ark-tweet-nlp-0.3.2.jar** is the tagger in Java
+
 **CMUTweetTagger.py** is the Python wrapper
 
 **pos_tags_extractor.py** - reads in raw tweet data and tags the tweet using the CMU tweet tagger. Extracts all unigrams, bigrams, trigrams, 4-grams and 5-grams from the tweets.
