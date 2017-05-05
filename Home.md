@@ -5,6 +5,7 @@
 
 **bow_create_csv.py** - contains functions to build unigram and bigram feature files, which can be fed into classifiers. The csv has event name in the first column, followed by the all the features, then the credibility in the last column.
 e.g
+
 |         Event name     | at    | aim   | …..    | credibility class |
 | attack_paris_police    | 123   | 1452  | …….    | 4                 |
 ….
